@@ -1,0 +1,3 @@
+[submodule "src/rpg_vikit"]
+	path = src/rpg_vikit
+	url = git@github.com:A4paper2003/custom-rpg-vikit.git
